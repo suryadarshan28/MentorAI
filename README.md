@@ -91,6 +91,34 @@ The original seven input features were reduced to two without any observed reduc
 
 This represents a 71.43% reduction in the number of input features.
 
+### Hyperparameter Tuning
+
+Performed GridSearchCV with 5-fold GroupKFold
+cross-validation.
+
+- Hyperparameter combinations: 18
+- Cross-validation fits: 90
+- Selection metric: Brier score
+
+#### Best Hyperparameters
+
+| Parameter | Value |
+|---|---|
+| n_estimators | 200 |
+| max_depth | None |
+| max_features | sqrt |
+| min_samples_leaf | 1 |
+| random_state | 42 |
+
+#### Results
+
+- Mean Brier Score: 0.097626
+- Mean ROC-AUC: 0.883669
+
+The original Random Forest hyperparameters were
+retained because none of the tested configurations
+achieved a better Brier score.
+
 ### Current Limitations
 
 The current model predicts submission correctness for known programming challenges. It does not yet estimate overall student competency or concept-level mastery.
@@ -134,7 +162,7 @@ MentorAI/
 - [x] Class imbalance handling
 - [x] Threshold optimisation
 - [x] Feature selection
-- [ ] Hyperparameter tuning
+- [x] Hyperparameter tuning
 - [ ] Probability calibration
 - [ ] Independent test evaluation
 - [ ] Deep knowledge tracing
