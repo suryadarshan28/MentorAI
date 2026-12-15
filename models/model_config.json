@@ -1,0 +1,9 @@
+{
+    "algorithm": "Random Forest",
+    "features": [
+        "challenge_id",
+        "attempt"
+    ],
+    "calibration": "uncalibrated",
+    "threshold": 0.3
+}

@@ -119,6 +119,26 @@ The original Random Forest hyperparameters were
 retained because none of the tested configurations
 achieved a better Brier score.
 
+### Probability Calibration and Final Model Selection
+
+Compared three probability estimation approaches using
+nested student-grouped cross-validation.
+
+| Method | Brier Score | ROC-AUC |
+|---|---:|---:|
+| Uncalibrated | 0.097626 | 0.882116 |
+| Sigmoid | 0.099700 | 0.882171 |
+| Isotonic | 0.097687 | 0.881491 |
+
+The uncalibrated Random Forest was selected because
+it achieved the lowest validation Brier score.
+
+Threshold optimisation confirmed a classification
+threshold of 0.30, achieving an F1-score of 0.6613.
+
+The final model was trained using all 7,173 training
+submissions. Independent test evaluation is pending.
+
 ### Current Limitations
 
 The current model predicts submission correctness for known programming challenges. It does not yet estimate overall student competency or concept-level mastery.
@@ -163,7 +183,7 @@ MentorAI/
 - [x] Threshold optimisation
 - [x] Feature selection
 - [x] Hyperparameter tuning
-- [ ] Probability calibration
+- [x] Probability calibration
 - [ ] Independent test evaluation
 - [ ] Deep knowledge tracing
 - [ ] Recommendation system
