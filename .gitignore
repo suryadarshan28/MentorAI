@@ -24,3 +24,6 @@ models/*.joblib
 
 # VS Code
 .vscode/
+
+#myfiles
+test.py
