@@ -273,7 +273,7 @@ Raw datasets, processed datasets, virtual environments and generated trained mod
 - [x] Probability calibration
 - [x] Final model and threshold selection
 - [x] Independent test evaluation
-- [ ] Student performance prediction engine
+- [x] Student performance prediction engine
 - [ ] Deep knowledge tracing
 - [ ] Recommendation system
 - [ ] Generative AI integration
